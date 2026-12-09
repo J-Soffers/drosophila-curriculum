@@ -67,11 +67,11 @@ Optionally, instructors can prepare a set of decapitated flies. This step is not
 
 | Hemilineage | Genotype | Behavior upon Optogenetic Activation |
 | :---- | :---- | :---- |
-| 2A | VGluT-GAL4AD/20x-UAS-CsChrimson.mVenus; Sox21A-GAL4DBD/+ | Wing buzzing |
-| 4B | ap-GAL4AD/CyO;fkbDBD,0x-UAS-CsChrimson.mVenus/(TM6B) | Leg extension |
-| 5B | 20x-UAS-CsChrimson.mVenus attP18/+; Vg-GAL4AD/CyO; Toy-GAL4DBD/In(4)Ci | Freeze |
-| 14A | 20x-UAS-CsChrimson.mVenus/+; Dr-GAL4DBD/+; Toy-GAL4AD/+ | Falling over |
-| 17A | Unc4-GAL4AD/FM7;; HMX-GAL4DBD/TM2 | Rogue leg spasms |
+| 2A | VGluT-GAL4AD/20x-UAS-CsChrimson.mVenus; Sox21A-GAL4DBD/+ | Wing buzzing |RRID:BDSC_608132|
+| 4B | ap-GAL4AD/CyO;fkbDBD,0x-UAS-CsChrimson.mVenus/(TM6B) | Leg extension |RRID:BDSC_608133|
+| 5B | 20x-UAS-CsChrimson.mVenus attP18/+; Vg-GAL4AD/CyO; Toy-GAL4DBD/In(4)Ci | Freeze |RRID:BDSC_608134|
+| 14A | 20x-UAS-CsChrimson.mVenus/+; Dr-GAL4DBD/+; Toy-GAL4AD/+ | Falling over |RRID:BDSC_608135 crossed to RRID:BDSC_55134}
+| 17A | Unc4-GAL4AD/FM7;; HMX-GAL4DBD/TM2 | Rogue leg spasms |RRID:BDSC_608132|
 
 : Fly Stocks and Behavioral Outputs {#tbl-hemilineage tbl-colwidths="[10,60,30]"}
 
